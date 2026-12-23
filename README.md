@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey there, I'm SilentThunder84 💻
 
-<!--
-**SilentThunder84/SilentThunder84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer · Diving into Rust
 
-Here are some ideas to get you started:
+> Yo, I'm a data scientist. Currently learning Kotlin. Into philosophy. Conversational Estonian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Haskell, JavaScript & Node.js, Kotlin & Android, TypeScript & Next.js, Julia, Ruby
+
+### Spoken languages
+
+- Learning Lithuanian & Bulgarian
+
+### Beyond code
+
+- Big on manga
+- Weekends are for side projects and long walks
+
+### Quick intro
+
+- 🌱 Learning Indonesian and Croatian
+- ⚡ Loves climbing and self-hosting
+
+_Always happy to talk shop._
